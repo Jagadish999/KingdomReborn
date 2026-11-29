@@ -1,0 +1,22 @@
+# Unreal Engine build and editor output
+/Binaries/
+/Build/Receipts/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Content/Developers/
+/Tools/Build/logs/
+__pycache__/
+*.pyc
+
+# IDE and user settings
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.log
+
+# Local reference projects and source downloads
+/ReferenceProjects/*
+!/ReferenceProjects/README.md
